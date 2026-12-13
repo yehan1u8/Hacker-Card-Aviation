@@ -1,0 +1,2 @@
+# Hacker-Card-Aviation
+A hack club work hop I have personalized to my own liking. Including a PCB circuit and image. For functionality I included QR codes for the Github and information i want to display. 
